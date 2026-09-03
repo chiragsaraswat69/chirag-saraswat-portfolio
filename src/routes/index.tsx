@@ -4,20 +4,20 @@ import studentPhoto from "../assets/student-photo.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Arjun Mehta — B.Tech Internship Portfolio" },
+      { title: "Chirag Saraswat — B.Tech Internship Portfolio" },
       {
         name: "description",
         content:
-          "First-year B.Tech Computer Science student portfolio with skills, education, certificates, hobbies, and contact details. Open to internships.",
+          "First-year B.Tech Electronics & Communication student portfolio with skills, education, certificates, hobbies, and contact details. Open to internships.",
       },
       {
         property: "og:title",
-        content: "Arjun Mehta — B.Tech Internship Portfolio",
+        content: "Chirag Saraswat — B.Tech Internship Portfolio",
       },
       {
         property: "og:description",
         content:
-          "First-year B.Tech Computer Science student portfolio with skills, education, certificates, hobbies, and contact details. Open to internships.",
+          "First-year B.Tech Electronics & Communication student portfolio with skills, education, certificates, hobbies, and contact details. Open to internships.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -38,69 +38,69 @@ const navLinks = [
 const skills = [
   {
     category: "Core",
-    items: ["C", "Python", "HTML", "CSS"],
+    items: ["C", "Python", "Electronics", "Circuit Design"],
   },
   {
-    category: "Web",
-    items: ["JavaScript", "React", "Git", "Figma"],
+    category: "Web & Tools",
+    items: ["HTML", "CSS", "JavaScript", "Git"],
   },
   {
     category: "Learning",
-    items: ["SQL", "Node.js", "TypeScript", "Docker"],
+    items: ["IoT", "Embedded Systems", "MATLAB", "Verilog"],
   },
 ];
 
 const education = [
   {
-    period: "2024 — Present",
-    title: "B.Tech, Computer Science",
-    school: "Sunrise Institute of Engineering · Year 1 · CGPA 8.6",
+    period: "2025 — Present",
+    title: "B.Tech, Electronics & Communication",
+    school: "JECRC University · Year 1 · CGPA 9.0",
     color: "bg-molten",
   },
   {
-    period: "2022 — 2024",
-    title: "Higher Secondary (CBSE)",
-    school: "Greenfield Senior Secondary · 92% · PCM + CS",
+    period: "2023 — 2024",
+    title: "Higher Secondary (Class 12)",
+    school: "SVM Sr. Sec. School, Khair Road, Aligarh · 80% · PCM",
     color: "bg-spectra",
   },
   {
-    period: "2022",
+    period: "2021 — 2022",
     title: "Secondary (Class 10)",
-    school: "Greenfield Public School · 9.1 CGPA",
+    school: "SBV Ashok Nagar, New Delhi · 70%",
     color: "bg-ember",
   },
 ];
 
 const certificates = [
   {
-    title: "Python for Everybody",
+    title: "Python for Data Science",
     issuer: "Coursera · 2024",
     file: "/certificates/python-certificate.pdf",
   },
   {
     title: "Responsive Web Design",
-    issuer: "freeCodeCamp · 2024",
+    issuer: "freeCodeCamp · 2025",
     file: "/certificates/web-design-certificate.pdf",
   },
   {
-    title: "C Programming Basics",
+    title: "C Programming Fundamentals",
     issuer: "NPTEL · 2024",
     file: "/certificates/c-programming-certificate.pdf",
   },
   {
-    title: "Intro to UI Design",
-    issuer: "Udemy · 2024",
+    title: "Intro to IoT & Embedded Systems",
+    issuer: "Udemy · 2025",
     file: "/certificates/ui-design-certificate.pdf",
   },
 ];
 
 const hobbies = [
-  { label: "Sketching UI concepts", color: "bg-molten/15 text-[#e2c8ff] ring-molten/30" },
-  { label: "Street photography", color: "bg-spectra/15 text-[#c4f6ff] ring-spectra/30" },
-  { label: "Indie game music", color: "bg-ember/15 text-[#ffd0e0] ring-ember/30" },
-  { label: "Sci-fi reading", color: "bg-molten/15 text-[#e2c8ff] ring-molten/30" },
-  { label: "Chess puzzles", color: "bg-spectra/15 text-[#c4f6ff] ring-spectra/30" },
-  { label: "Street food hunts", color: "bg-ember/15 text-[#ffd0e0] ring-ember/30" },
+  { label: "Tinkering with electronics", color: "bg-molten/15 text-[#e2c8ff] ring-molten/30" },
+  { label: "IoT side projects", color: "bg-spectra/15 text-[#c4f6ff] ring-spectra/30" },
+  { label: "Singing", color: "bg-ember/15 text-[#ffd0e0] ring-ember/30" },
+  { label: "Studying new tech", color: "bg-molten/15 text-[#e2c8ff] ring-molten/30" },
+  { label: "Circuit simulations", color: "bg-spectra/15 text-[#c4f6ff] ring-spectra/30" },
+  { label: "Exploring sensors & modules", color: "bg-ember/15 text-[#ffd0e0] ring-ember/30" },
 ];
 
 function Index() {
@@ -113,7 +113,7 @@ function Index() {
             href="#top"
             className="font-display text-lg font-semibold tracking-tight text-zinc-100"
           >
-            Arjun<span className="text-molten">.</span>
+            Chirag<span className="text-molten">.</span>
           </a>
           <div className="hidden gap-7 text-sm text-zinc-400 sm:flex">
             {navLinks.map((link) => (
@@ -145,15 +145,15 @@ function Index() {
           <div>
             <div className="mb-6 inline-flex items-center gap-2 rounded-full glass-chip px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-zinc-300 ring-1 ring-white/10">
               <span className="size-1.5 rounded-full bg-spectra" />
-              B.Tech · Year 1 · Seeking internship
+              B.Tech · ECE · Year 1 · Seeking internship
             </div>
             <h1 className="max-w-[18ch] font-display text-5xl font-semibold leading-none tracking-tight text-balance sm:text-6xl lg:text-7xl text-zinc-100">
-              Arjun Mehta, building <span className="shimmer">bright ideas</span> in code.
+              Chirag Saraswat, wiring <span className="shimmer">ideas to life</span>.
             </h1>
             <p className="mt-7 max-w-[46ch] text-base leading-relaxed text-pretty text-zinc-400 sm:text-lg">
-              First-year computer science student who loves turning rough sketches into tidy, fast
-              web things. Currently hunting for a summer internship where I can ship, learn, and
-              grow.
+              First-year Electronics & Communication student who loves building with circuits,
+              code, and curiosity. Looking for an internship where I can learn hands-on and contribute
+              to real hardware or IoT projects.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a
@@ -184,7 +184,7 @@ function Index() {
             </div>
             <div className="absolute -left-4 bottom-8 rounded-2xl glass px-5 py-3 text-xs ring-1 ring-white/10">
               <p className="font-medium text-zinc-100">Open to remote</p>
-              <p className="text-zinc-500">Pune, IN</p>
+              <p className="text-zinc-500">Jaipur, IN</p>
             </div>
           </div>
         </div>
@@ -201,21 +201,22 @@ function Index() {
           </div>
           <div className="space-y-5 text-base leading-relaxed text-pretty text-zinc-400 sm:text-lg">
             <p>
-              Hi! I&apos;m Arjun, a B.Tech freshman at a mid-sized engineering college. I spend my
-              evenings sketching UI ideas, my mornings reading docs, and my weekends building small
-              tools that I&apos;m a little proud of.
+              Hi! I&apos;m Chirag, a B.Tech freshman in Electronics & Communication at JECRC
+              University. I spend my evenings experimenting with sensors and microcontrollers, my
+              mornings learning new programming concepts, and my weekends building small IoT projects
+              that I&apos;m genuinely proud of.
             </p>
             <div className="grid grid-cols-3 gap-3 pt-2">
               <div className="rounded-2xl glass-chip p-4 ring-1 ring-white/10">
-                <p className="font-display text-2xl font-semibold text-zinc-100">8.6</p>
+                <p className="font-display text-2xl font-semibold text-zinc-100">9.0</p>
                 <p className="mt-1 text-xs text-zinc-500">CGPA · 1st year</p>
               </div>
               <div className="rounded-2xl glass-chip p-4 ring-1 ring-white/10">
-                <p className="font-display text-2xl font-semibold text-zinc-100">12</p>
+                <p className="font-display text-2xl font-semibold text-zinc-100">8+</p>
                 <p className="mt-1 text-xs text-zinc-500">Mini projects</p>
               </div>
               <div className="rounded-2xl glass-chip p-4 ring-1 ring-white/10">
-                <p className="font-display text-2xl font-semibold text-zinc-100">6</p>
+                <p className="font-display text-2xl font-semibold text-zinc-100">4</p>
                 <p className="mt-1 text-xs text-zinc-500">Certifications</p>
               </div>
             </div>
@@ -334,9 +335,9 @@ function Index() {
                 within a day or two.
               </p>
               <div className="mt-6 space-y-2 text-sm text-zinc-300">
-                <p>arjun.mehta@campus.edu</p>
-                <p>+91 90000 12345</p>
-                <p>Pune, India</p>
+                <p>chiragsaraswat1786@gmail.com</p>
+                <p>+91 70426 84315</p>
+                <p>Jaipur, India</p>
               </div>
             </div>
             <form
@@ -378,9 +379,9 @@ function Index() {
       <footer className="border-t border-white/5">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
           <span className="font-display font-semibold text-zinc-300">
-            Arjun Mehta<span className="text-molten">.</span>
+            Chirag Saraswat<span className="text-molten">.</span>
           </span>
-          <p>Designed & built with a fresh notebook mindset · 2025</p>
+          <p>Designed & built with curiosity and solder · 2026</p>
         </div>
       </footer>
     </div>
