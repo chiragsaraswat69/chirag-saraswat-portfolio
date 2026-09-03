@@ -176,7 +176,7 @@ function Index() {
             <div className="relative overflow-hidden rounded-[2rem] glass ring-1 ring-white/10">
               <img
                 src={studentPhoto}
-                alt="Arjun Mehta — B.Tech CSE student"
+                alt="Chirag Saraswat — B.Tech ECE student"
                 width={1024}
                 height={1280}
                 className="aspect-[4/5] w-full object-cover"
@@ -341,7 +341,7 @@ function Index() {
               </div>
             </div>
             <form
-              action="mailto:arjun.mehta@campus.edu"
+              action="mailto:chiragsaraswat1786@gmail.com"
               method="post"
               encType="text/plain"
               className="space-y-4"
