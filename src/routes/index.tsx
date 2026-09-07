@@ -58,13 +58,13 @@ const education = [
     color: "bg-molten",
   },
   {
-    period: "2023 — 2024",
+    period: "2025 — 2026",
     title: "Higher Secondary (Class 12)",
     school: "SVM Sr. Sec. School, Khair Road, Aligarh · 80% · PCM",
     color: "bg-spectra",
   },
   {
-    period: "2021 — 2022",
+    period: "2023 — 2024",
     title: "Secondary (Class 10)",
     school: "SBV Ashok Nagar, New Delhi · 70%",
     color: "bg-ember",
