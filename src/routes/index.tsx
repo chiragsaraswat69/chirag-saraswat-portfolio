@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import profilePhotoAsset from "../assets/chirag-profile.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -175,7 +174,7 @@ function Index() {
             <div className="absolute -inset-4 rounded-[2rem] bg-molten/20 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] glass ring-1 ring-white/10">
               <img
-                src={profilePhotoAsset.url}
+                src="/images/chirag-profile.jpg"
                 alt="Chirag Saraswat — B.Tech ECE student"
                 width={1024}
                 height={1280}
